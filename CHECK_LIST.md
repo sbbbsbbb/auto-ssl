@@ -1,4 +1,4 @@
-## Certificate Status (Updated at 2026-11-29 03:53:51)
+## Certificate Status (Updated at 2026-11-30 04:27:16)
 | Domain | Expiry Date (EC) | Issuer (EC) | Expiry Date (RSA) | Issuer (RSA) |
 |--------|------------------|-------------|-------------------|--------------|
 | showcolor.cc | Feb  6 05:51:04 2026 GMT |  O=Let's Encrypt | Feb  3 05:55:16 2026 GMT |  O=Let's Encrypt |
